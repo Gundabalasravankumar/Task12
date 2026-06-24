@@ -1,0 +1,31 @@
+const indianNames = [
+  'Aarav Sharma',
+  'Aditi Patel',
+  'Rahul Verma',
+  'Sneha Iyer',
+  'Vikram Singh',
+  'Priya Reddy',
+  'Ananya Gupta',
+  'Rohan Mehta',
+  'Kavya Nair',
+  'Devansh Kapoor',
+  'Isha Bhatt',
+  'Aman Joshi',
+  'Nisha Kaur',
+  'Siddharth Rao',
+  'Meera Choudhary',
+  'Ritika Desai',
+  'Arjun Malhotra',
+  'Pooja Sinha',
+  'Tarun Bhatia',
+  'Neha Singh',
+]
+
+export const users = Array.from({ length: 20 }, (_, index) => ({
+  id: index + 1,
+  name: indianNames[index],
+  email: `${indianNames[index].toLowerCase().replace(/\s+/g, '')}@example.com`,
+  city: ['Mumbai', 'Delhi', 'Bengaluru', 'Chennai', 'Kolkata'][index % 5],
+  role: ['Developer', 'Designer', 'QA Engineer', 'Product Owner', 'DevOps'][index % 5],
+  status: ['Active', 'Pending', 'Inactive'][index % 3],
+}))
